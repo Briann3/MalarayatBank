@@ -1,0 +1,13 @@
+SQL Server commands belong in SSMS (or sqlcmd), NOT in PowerShell.
+
+1. Open SQL Server Management Studio (or Azure Data Studio).
+2. Connect to your server (e.g. 192.168.8.5) as an admin.
+3. New Query, paste and execute, for example:
+
+   ALTER LOGIN [sa] ENABLE;
+
+   (Set the real password in SSMS / Security / Logins / sa — Properties.)
+
+4. Put the same password on the first line of db-password.txt in this project folder.
+
+If you paste "ALTER LOGIN..." into PowerShell, you will get errors — that is expected.

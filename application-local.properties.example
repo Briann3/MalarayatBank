@@ -1,0 +1,4 @@
+# Copy to application-local.properties and set the password (same as SSMS: sa @ 192.168.8.5).
+# In .properties files, a literal $ must be written as $$ (e.g. pass$$word for pass$word).
+# Or run .\run.ps1 — it creates this file for you.
+spring.datasource.password=YOUR_PASSWORD_HERE
